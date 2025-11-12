@@ -23,3 +23,13 @@ def test_add_hard():
 ])
 def test_is_even(value, expected):
     assert is_even(value) == expected
+
+
+@pytest.fixture
+def sample_numbers():
+    return [4, 2, 6, 35532, 432, 222, 10, 6060]
+
+
+def test_all_even(sample_numbers):
+    for n in sample_numbers:
+        assert is_even(n)
